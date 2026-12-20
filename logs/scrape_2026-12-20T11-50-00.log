@@ -1,0 +1,166 @@
+11:50:00  INFO     Starting scrape: 27 countries, 5 queries each
+11:50:01  INFO     [PL] 'artificial intelligence' → 100 entries, 29 kept so far
+/home/runner/work/EU_AI_News/EU_AI_News/eu_ai_news_scraper.py:230: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "scraped_at":   datetime.utcnow().isoformat(),
+11:50:01  INFO     [DE] 'artificial intelligence' → 100 entries, 58 kept so far
+11:50:01  INFO     [FR] 'artificial intelligence' → 101 entries, 72 kept so far
+11:50:01  INFO     [IT] 'artificial intelligence' → 100 entries, 53 kept so far
+11:50:01  INFO     [ES] 'artificial intelligence' → 100 entries, 74 kept so far
+11:50:02  INFO     [PL] 'AI regulation' → 95 entries, 110 kept so far
+11:50:03  INFO     [FR] 'AI regulation' → 100 entries, 155 kept so far
+11:50:03  INFO     [IT] 'AI regulation' → 100 entries, 140 kept so far
+11:50:03  INFO     [ES] 'AI regulation' → 76 entries, 123 kept so far
+11:50:03  INFO     [DE] 'AI regulation' → 100 entries, 137 kept so far
+11:50:04  INFO     [FR] 'machine learning' → 100 entries, 209 kept so far
+11:50:04  INFO     [PL] 'machine learning' → 100 entries, 157 kept so far
+11:50:04  INFO     [IT] 'machine learning' → 100 entries, 218 kept so far
+11:50:04  INFO     [DE] 'machine learning' → 100 entries, 188 kept so far
+11:50:04  INFO     [ES] 'machine learning' → 100 entries, 197 kept so far
+11:50:06  INFO     [FR] 'EU AI Act' → 100 entries, 247 kept so far
+11:50:06  INFO     [PL] 'EU AI Act' → 77 entries, 185 kept so far
+11:50:06  INFO     [IT] 'EU AI Act' → 100 entries, 277 kept so far
+11:50:06  INFO     [ES] 'EU AI Act' → 78 entries, 225 kept so far
+11:50:06  INFO     [DE] 'EU AI Act' → 100 entries, 239 kept so far
+11:50:07  INFO     [FR] 'generative AI' → 100 entries, 267 kept so far
+11:50:07  INFO     [PL] 'generative AI' → 100 entries, 214 kept so far
+11:50:07  INFO     [IT] 'generative AI' → 100 entries, 323 kept so far
+11:50:07  INFO     [DE] 'generative AI' → 100 entries, 262 kept so far
+11:50:07  INFO     [ES] 'generative AI' → 100 entries, 264 kept so far
+11:50:08  INFO     [FR] +235 new articles saved
+11:50:08  INFO     [PL] +160 new articles saved
+11:50:08  INFO     [IT] +282 new articles saved
+11:50:08  INFO     [DE] +239 new articles saved
+11:50:08  INFO     [ES] +219 new articles saved
+11:50:09  INFO     [BE] 'artificial intelligence' → 100 entries, 72 kept so far
+11:50:09  INFO     [SE] 'artificial intelligence' → 100 entries, 25 kept so far
+11:50:09  INFO     [NL] 'artificial intelligence' → 100 entries, 12 kept so far
+11:50:09  INFO     [AT] 'artificial intelligence' → 100 entries, 46 kept so far
+11:50:09  INFO     [DK] 'artificial intelligence' → 100 entries, 21 kept so far
+11:50:10  INFO     [BE] 'AI regulation' → 100 entries, 152 kept so far
+11:50:10  INFO     [SE] 'AI regulation' → 78 entries, 39 kept so far
+11:50:10  INFO     [NL] 'AI regulation' → 75 entries, 57 kept so far
+11:50:10  INFO     [DK] 'AI regulation' → 57 entries, 25 kept so far
+11:50:11  INFO     [AT] 'AI regulation' → 100 entries, 126 kept so far
+11:50:12  INFO     [SE] 'machine learning' → 73 entries, 54 kept so far
+11:50:12  INFO     [NL] 'machine learning' → 100 entries, 110 kept so far
+11:50:12  INFO     [BE] 'machine learning' → 100 entries, 205 kept so far
+11:50:12  INFO     [DK] 'machine learning' → 73 entries, 41 kept so far
+11:50:12  INFO     [AT] 'machine learning' → 100 entries, 189 kept so far
+11:50:13  INFO     [SE] 'EU AI Act' → 56 entries, 61 kept so far
+11:50:13  INFO     [NL] 'EU AI Act' → 100 entries, 138 kept so far
+11:50:13  INFO     [DK] 'EU AI Act' → 51 entries, 58 kept so far
+11:50:14  INFO     [BE] 'EU AI Act' → 100 entries, 254 kept so far
+11:50:14  INFO     [AT] 'EU AI Act' → 100 entries, 246 kept so far
+11:50:15  INFO     [SE] 'generative AI' → 78 entries, 75 kept so far
+11:50:15  INFO     [NL] 'generative AI' → 100 entries, 172 kept so far
+11:50:15  INFO     [DK] 'generative AI' → 90 entries, 81 kept so far
+11:50:15  INFO     [BE] 'generative AI' → 100 entries, 267 kept so far
+11:50:15  INFO     [AT] 'generative AI' → 100 entries, 269 kept so far
+11:50:16  INFO     [SE] +50 new articles saved
+11:50:16  INFO     [NL] +115 new articles saved
+11:50:16  INFO     [DK] +49 new articles saved
+11:50:16  INFO     [BE] +55 new articles saved
+11:50:16  INFO     [FI] 'artificial intelligence' → 100 entries, 54 kept so far
+11:50:16  INFO     [AT] +57 new articles saved
+11:50:16  INFO     [PT] 'artificial intelligence' → 100 entries, 64 kept so far
+11:50:16  INFO     [CZ] 'artificial intelligence' → 100 entries, 21 kept so far
+11:50:17  INFO     [RO] 'artificial intelligence' → 100 entries, 41 kept so far
+11:50:17  INFO     [HU] 'artificial intelligence' → 100 entries, 19 kept so far
+11:50:18  INFO     [FI] 'AI regulation' → 64 entries, 72 kept so far
+11:50:18  INFO     [CZ] 'AI regulation' → 77 entries, 53 kept so far
+11:50:18  INFO     [PT] 'AI regulation' → 100 entries, 119 kept so far
+11:50:18  INFO     [RO] 'AI regulation' → 75 entries, 47 kept so far
+11:50:18  INFO     [HU] 'AI regulation' → 79 entries, 19 kept so far
+11:50:19  INFO     [FI] 'machine learning' → 90 entries, 107 kept so far
+11:50:19  INFO     [CZ] 'machine learning' → 64 entries, 68 kept so far
+11:50:20  WARNING  [RO] Feed parse issue for 'machine learning'
+11:50:20  INFO     [PT] 'machine learning' → 100 entries, 189 kept so far
+11:50:20  INFO     [HU] 'machine learning' → 92 entries, 43 kept so far
+11:50:20  INFO     [RO] 'EU AI Act' → 78 entries, 75 kept so far
+11:50:21  INFO     [FI] 'EU AI Act' → 49 entries, 136 kept so far
+11:50:21  INFO     [CZ] 'EU AI Act' → 76 entries, 79 kept so far
+11:50:21  WARNING  [HU] Feed parse issue for 'EU AI Act'
+11:50:21  INFO     [PT] 'EU AI Act' → 72 entries, 205 kept so far
+11:50:22  INFO     [RO] 'generative AI' → 97 entries, 94 kept so far
+11:50:22  INFO     [HU] 'generative AI' → 81 entries, 65 kept so far
+11:50:22  INFO     [FI] 'generative AI' → 66 entries, 174 kept so far
+11:50:22  INFO     [CZ] 'generative AI' → 77 entries, 102 kept so far
+11:50:23  INFO     [RO] +79 new articles saved
+11:50:23  INFO     [HU] +51 new articles saved
+11:50:23  INFO     [PT] 'generative AI' → 100 entries, 238 kept so far
+11:50:23  INFO     [GR] 'artificial intelligence' → 100 entries, 35 kept so far
+11:50:23  INFO     [SK] 'artificial intelligence' → 89 entries, 21 kept so far
+11:50:23  INFO     [FI] +119 new articles saved
+11:50:23  INFO     [CZ] +82 new articles saved
+11:50:24  INFO     [HR] 'artificial intelligence' → 100 entries, 44 kept so far
+11:50:24  INFO     [PT] +194 new articles saved
+11:50:24  INFO     [IE] 'artificial intelligence' → 100 entries, 63 kept so far
+11:50:24  INFO     [BG] 'artificial intelligence' → 100 entries, 40 kept so far
+11:50:25  INFO     [GR] 'AI regulation' → 70 entries, 94 kept so far
+11:50:25  INFO     [SK] 'AI regulation' → 30 entries, 25 kept so far
+11:50:25  INFO     [HR] 'AI regulation' → 102 entries, 97 kept so far
+11:50:26  INFO     [IE] 'AI regulation' → 100 entries, 120 kept so far
+11:50:26  INFO     [BG] 'AI regulation' → 37 entries, 42 kept so far
+11:50:26  INFO     [GR] 'machine learning' → 97 entries, 130 kept so far
+11:50:26  INFO     [SK] 'machine learning' → 60 entries, 43 kept so far
+11:50:27  INFO     [HR] 'machine learning' → 100 entries, 153 kept so far
+11:50:27  WARNING  [BG] Feed parse issue for 'machine learning'
+11:50:27  INFO     [IE] 'machine learning' → 100 entries, 185 kept so far
+11:50:27  INFO     [SK] 'EU AI Act' → 49 entries, 50 kept so far
+11:50:28  INFO     [BG] 'EU AI Act' → 33 entries, 48 kept so far
+11:50:28  INFO     [GR] 'EU AI Act' → 69 entries, 149 kept so far
+11:50:28  INFO     [HR] 'EU AI Act' → 100 entries, 236 kept so far
+11:50:29  INFO     [SK] 'generative AI' → 41 entries, 55 kept so far
+11:50:29  INFO     [BG] 'generative AI' → 33 entries, 63 kept so far
+11:50:29  INFO     [IE] 'EU AI Act' → 100 entries, 261 kept so far
+11:50:29  INFO     [GR] 'generative AI' → 100 entries, 196 kept so far
+11:50:30  INFO     [HR] 'generative AI' → 102 entries, 322 kept so far
+11:50:30  INFO     [SK] +37 new articles saved
+11:50:30  INFO     [BG] +50 new articles saved
+11:50:30  INFO     [LT] 'artificial intelligence' → 75 entries, 24 kept so far
+11:50:30  INFO     [SI] 'artificial intelligence' → 100 entries, 43 kept so far
+11:50:30  INFO     [GR] +165 new articles saved
+11:50:31  INFO     [IE] 'generative AI' → 100 entries, 347 kept so far
+11:50:31  INFO     [HR] +316 new articles saved
+11:50:31  INFO     [LV] 'artificial intelligence' → 70 entries, 29 kept so far
+11:50:31  INFO     [EE] 'artificial intelligence' → 90 entries, 51 kept so far
+11:50:32  INFO     [IE] +151 new articles saved
+11:50:32  INFO     [LT] 'AI regulation' → 13 entries, 24 kept so far
+11:50:32  INFO     [SI] 'AI regulation' → 16 entries, 43 kept so far
+11:50:32  INFO     [CY] 'artificial intelligence' → 100 entries, 35 kept so far
+11:50:32  INFO     [LV] 'AI regulation' → 8 entries, 29 kept so far
+11:50:33  INFO     [EE] 'AI regulation' → 10 entries, 51 kept so far
+11:50:33  INFO     [LT] 'machine learning' → 24 entries, 27 kept so far
+11:50:33  INFO     [SI] 'machine learning' → 26 entries, 45 kept so far
+11:50:34  INFO     [LV] 'machine learning' → 13 entries, 33 kept so far
+11:50:34  INFO     [CY] 'AI regulation' → 71 entries, 95 kept so far
+11:50:34  INFO     [EE] 'machine learning' → 17 entries, 52 kept so far
+11:50:34  INFO     [LT] 'EU AI Act' → 17 entries, 29 kept so far
+11:50:34  INFO     [SI] 'EU AI Act' → 27 entries, 51 kept so far
+11:50:35  INFO     [LV] 'EU AI Act' → 10 entries, 33 kept so far
+11:50:35  INFO     [CY] 'machine learning' → 99 entries, 133 kept so far
+11:50:35  INFO     [EE] 'EU AI Act' → 16 entries, 54 kept so far
+11:50:36  INFO     [SI] 'generative AI' → 17 entries, 53 kept so far
+11:50:36  INFO     [LT] 'generative AI' → 12 entries, 35 kept so far
+11:50:36  INFO     [LV] 'generative AI' → 11 entries, 34 kept so far
+11:50:37  INFO     [CY] 'EU AI Act' → 69 entries, 154 kept so far
+11:50:37  INFO     [SI] +31 new articles saved
+11:50:37  INFO     [LT] +20 new articles saved
+11:50:37  INFO     [EE] 'generative AI' → 14 entries, 59 kept so far
+11:50:37  INFO     [MT] 'artificial intelligence' → 100 entries, 44 kept so far
+11:50:37  INFO     [LV] +22 new articles saved
+11:50:37  INFO     [LU] 'artificial intelligence' → 101 entries, 72 kept so far
+11:50:38  INFO     [EE] +41 new articles saved
+11:50:38  INFO     [MT] 'AI regulation' → 102 entries, 97 kept so far
+11:50:38  INFO     [CY] 'generative AI' → 100 entries, 201 kept so far
+11:50:39  INFO     [LU] 'AI regulation' → 100 entries, 154 kept so far
+11:50:39  INFO     [MT] 'machine learning' → 100 entries, 153 kept so far
+11:50:39  INFO     [CY] +11 new articles saved
+11:50:40  INFO     [MT] 'EU AI Act' → 100 entries, 236 kept so far
+11:50:40  INFO     [LU] 'machine learning' → 100 entries, 208 kept so far
+11:50:41  INFO     [MT] 'generative AI' → 102 entries, 322 kept so far
+11:50:42  INFO     [LU] 'EU AI Act' → 100 entries, 246 kept so far
+11:50:42  INFO     [MT] +0 new articles saved
+11:50:43  INFO     [LU] 'generative AI' → 100 entries, 266 kept so far
+11:50:44  INFO     [LU] +0 new articles saved
+11:50:44  INFO     Scrape complete. 2830 new articles this run.
